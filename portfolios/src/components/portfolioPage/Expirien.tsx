@@ -12,7 +12,7 @@ const Expirien = () => {
     : null;
 
   const [loading, setLoading] = useState(true);
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+
   const [formDatas, setFormDatas] = useState<any>(null);
 
   useEffect(() => {

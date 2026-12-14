@@ -23,7 +23,7 @@ const SettingPage = () => {
       newPassword: e.currentTarget.newPassword.value,
     };
     console.log(user);
-    
+
     password(user);
     toast.success('You are logged in successfully!', {
       position: toast.POSITION.TOP_RIGHT,

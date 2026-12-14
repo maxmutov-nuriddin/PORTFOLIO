@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: portfolios
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: portfolios/package-lock.json
+      - run: npm ci
+      - name: Lint (errors fail the build)
+        run: npx eslint . --ext ts,tsx --report-unused-disable-directives
+      - name: Typecheck and build
+        run: npm run build

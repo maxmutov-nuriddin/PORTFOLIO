@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
+
 import { useEffect, useState } from 'react';
 import Carousel from 'react-multi-carousel';
 import request from '../../server';

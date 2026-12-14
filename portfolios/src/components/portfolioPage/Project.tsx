@@ -19,7 +19,7 @@ const Projects = () => {
   const userId = localStorage.getItem("PORTFOLIO_USER")
     ? JSON.parse(localStorage.getItem("PORTFOLIO_USER") || "")
     : null;
-    
+
 
   const [loading, setLoading] = useState(true);
   // eslint-disable-next-line @typescript-eslint/no-explicit-any

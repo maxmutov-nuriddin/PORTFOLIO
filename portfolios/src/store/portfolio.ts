@@ -81,7 +81,7 @@ const usePortfolio = create<PortfolioState>()(
           const {
             data: { pagination, data },
           } = await request.get(`portfolios`, { params });
-          
+
           set((state) => {
             state.portfolio = data;
             state.total = pagination.total;
